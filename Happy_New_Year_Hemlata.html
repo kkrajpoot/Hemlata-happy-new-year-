@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy New Year Hemlata!</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#fff;text-align:center;overflow-x:hidden;background:radial-gradient(circle at top,#653b91,#21143f 55%,#100d24)}
+main{min-height:100vh;display:grid;place-items:center;padding:28px 18px}.card{width:min(680px,100%);padding:34px 22px;border:1px solid #ffffff40;border-radius:28px;background:#ffffff12;backdrop-filter:blur(10px);box-shadow:0 18px 60px #0005}
+h1{font-size:clamp(2.4rem,9vw,4.6rem);line-height:1.05;margin:8px 0 16px;color:#ffe2f1;text-shadow:0 0 24px #ff83c8}
+.name{font-size:1.5rem;color:#ffe7a8;font-weight:700}.sub{font-size:1.1rem;line-height:1.7;color:#f8eafa}
+button{border:0;border-radius:999px;padding:14px 23px;margin-top:18px;font-size:1rem;font-weight:700;color:#4a225e;background:linear-gradient(90deg,#ffd5e8,#ffe9a8);cursor:pointer}
+#wishes{display:none;margin-top:24px;text-align:left}.wish{padding:15px;margin:12px 0;border-radius:16px;background:#ffffff16;border:1px solid #ffffff25;line-height:1.55}
+footer{margin-top:22px;color:#e9d8f4;font-size:.9rem}.spark{position:fixed;top:-30px;animation:fall linear infinite;pointer-events:none;font-size:22px;opacity:.85}@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+</style>
+</head>
+<body>
+<main><section class="card">
+<div style="font-size:2rem">🎆 💗 🎀</div>
+<p class="name">For Hemlata</p>
+<h1>Happy New Year!</h1>
+<p class="sub">Naya saal tumhari life mein dher saari khushiyan, pyaari memories aur endless smiles lekar aaye. ✨</p>
+<p class="sub">Tumhari friendship mere liye bahut special hai. Door rehkar bhi tum ek achhi si smile ki wajah ban jaati ho. 🥹</p>
+<button onclick="document.getElementById('wishes').style.display='block';this.style.display='none'">Tap for your wishes 💌</button>
+<div id="wishes">
+<div class="wish">🌸 Hemlata, tumhara har din khushiyon se bhara ho.</div>
+<div class="wish">💖 Tumhare saare achhe dreams poore hon aur tum hamesha confident raho.</div>
+<div class="wish">🫶 Hamari friendship mein hamesha hasi, trust aur sweet memories bani rahein.</div>
+<div class="wish">🌟 Jab bhi din tough ho, yaad rakhna: tum important ho aur tumhari smile matter karti hai.</div>
+<div class="wish">🎀 Thank you for being such a lovely best friend. Stay happy, stay blessed!</div>
+<p style="text-align:center;font-size:1.2rem;color:#ffe2f1"><b>With lots of best-friend wishes 💗</b></p>
+</div>
+<footer>Made specially for Hemlata ✨</footer>
+</section></main>
+<script>
+const icons=['💗','✨','🌸','🎀','⭐'];
+for(let i=0;i<24;i++){let s=document.createElement('span');s.className='spark';s.textContent=icons[i%icons.length];s.style.left=(Math.random()*100)+'vw';s.style.animationDuration=(6+Math.random()*8)+'s';s.style.animationDelay=(-Math.random()*12)+'s';document.body.appendChild(s)}
+</script>
+</body></html>
